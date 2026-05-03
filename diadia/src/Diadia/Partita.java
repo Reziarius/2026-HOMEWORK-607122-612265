@@ -71,5 +71,20 @@ public class Partita {
 		this.finita = true;
 	}
 
+	public boolean giocatoreIsVivo() {
+		
+		
+		return this.getGiocatore().getCfu() >0;
+	}
+	
+	@Override
+	public String toString() {
+    	StringBuilder risultato = new StringBuilder();
+    	risultato.append(this.stanzaCorrente.getDescrizione());
+    	risultato.append(this.giocatore.toString());
+    	
+    	return risultato.toString();    	
+	}
+
 	
 }

@@ -12,7 +12,7 @@ public class Borsa {
 	/*costruttore*/
 	
 	public Borsa() {
-	this(DEFAULT_PESO_MAX_BORSA);
+		this(DEFAULT_PESO_MAX_BORSA);
 	}
 	
 	
@@ -99,7 +99,7 @@ public class Borsa {
 		return a;
 	}
 	
-	
+	@Override
 	public String toString() {
 		StringBuilder s = new StringBuilder();
 

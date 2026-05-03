@@ -30,4 +30,14 @@ public class Giocatore {
 	public void setBorsa(Borsa borsa) {
 		this.borsa = borsa;
 	}
+	
+	@Override
+	public String toString() {
+    	StringBuilder risultato = new StringBuilder();
+    	
+    	risultato.append("hai a disposizione ancora "+this.cfu+" cfu\n");
+    	risultato.append(this.borsa.toString());
+    	
+    	return risultato.toString();
+    }
 }

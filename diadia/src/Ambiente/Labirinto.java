@@ -44,7 +44,7 @@ public class Labirinto {
 		atrio.addAttrezzo(osso);
 
 		// il gioco comincia nell'atrio
-        this.stanzaIniziale = atrio;  
+        this.stanzaIniziale = atrio;
 		this.stanzaVincente = biblioteca;
     }
 
