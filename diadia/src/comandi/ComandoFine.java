@@ -7,6 +7,7 @@ import Diadia.Partita;
 public class ComandoFine implements Comando {
 	
 	private IO io;
+	static final private String nome="fine";
 	
 
 	@Override
@@ -28,6 +29,14 @@ public class ComandoFine implements Comando {
 		this.io = io;
 	}
 	
-	
+	public String getNome() {
+		return this.nome;
+	}
+
+	@Override
+	public String getParametro() {
+		// TODO Auto-generated method stub
+		return null;
+	}
 
 }

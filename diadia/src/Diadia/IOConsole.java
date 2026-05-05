@@ -21,4 +21,7 @@ public class IOConsole implements IO{
 		return riga;
 
 	}
+	public String leggiOutput() {
+		return null;
+	}
 }

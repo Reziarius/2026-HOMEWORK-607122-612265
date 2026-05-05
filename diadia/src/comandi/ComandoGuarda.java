@@ -7,6 +7,7 @@ import Diadia.Partita;
 public class ComandoGuarda implements Comando{
 	
 	private IO io;
+	static final private String nome="guarda";
 
 	@Override
 	public void esegui(Partita partita) {
@@ -27,5 +28,14 @@ public class ComandoGuarda implements Comando{
 		this.io = io;
 	}
 	
+	public String getNome() {
+		return this.nome;
+	}
+
+	@Override
+	public String getParametro() {
+		// TODO Auto-generated method stub
+		return null;
+	}
 
 }

@@ -86,5 +86,7 @@ public class Partita {
     	return risultato.toString();    	
 	}
 
-	
+	public void setLabirinto(Labirinto labirinto) {
+		this.labirinto=labirinto;
+	}
 }

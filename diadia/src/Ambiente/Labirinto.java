@@ -12,6 +12,11 @@ public class Labirinto {
         creaStanze();
     }
 	
+	public Labirinto(Stanza iniziale,Stanza finale) {
+		this.stanzaIniziale=iniziale;
+		this.stanzaVincente=finale;
+	}
+	
     private void creaStanze() {
 
 		/* crea gli attrezzi */

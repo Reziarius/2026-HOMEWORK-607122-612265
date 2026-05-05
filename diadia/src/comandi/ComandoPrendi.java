@@ -9,6 +9,7 @@ public class ComandoPrendi implements Comando {
 	
 	private String attrezzo;
 	private IO io;
+	static final private String nome="prendi";
 
 	@Override
 	public void esegui(Partita partita) {
@@ -46,6 +47,16 @@ public class ComandoPrendi implements Comando {
 	public void setIoConsole(IO io) {
 		// TODO Auto-generated method stub
 		this.io=io;
+	}
+	
+	public String getNome() {
+		return this.nome;
+	}
+
+	@Override
+	public String getParametro() {
+		// TODO Auto-generated method stub
+		return this.attrezzo;
 	}
 	
 

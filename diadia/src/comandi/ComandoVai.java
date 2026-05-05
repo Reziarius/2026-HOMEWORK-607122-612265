@@ -9,6 +9,7 @@ public class ComandoVai implements Comando {
 	
 	private String direzione;
 	private IO io;
+	static final private String nome="vai";
 	
 		/**
 		* esecuzione del comando
@@ -48,6 +49,17 @@ public class ComandoVai implements Comando {
 	@Override
 	public void setIoConsole(IO io) {
 		this.io = io;
+	}
+	
+	public String getNome() {
+		return this.nome;
+	}
+
+
+	@Override
+	public String getParametro() {
+		// TODO Auto-generated method stub
+		return this.direzione;
 	}
 }
 

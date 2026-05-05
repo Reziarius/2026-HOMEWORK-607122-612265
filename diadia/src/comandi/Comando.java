@@ -17,4 +17,8 @@ public interface Comando {
 	
 	public void setIoConsole(IO io);
 
+	public String getNome();
+
+	public String getParametro();
+
 }

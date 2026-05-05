@@ -5,7 +5,7 @@ import Attrezzi.Attrezzo;
 public class StanzaBuia extends Stanza{
 	
 	private String attrezzoLuce;
-	static final private String desc = "qui c'è un buio pesto\n";
+	static final private String desc = "qui c'è buio pesto\n";
 	
 	public StanzaBuia(String nome, String attrezzoLuce) {
 		super(nome);
@@ -22,9 +22,7 @@ public class StanzaBuia extends Stanza{
     	if(this.hasAttrezzo(attrezzoLuce)) {
             return super.getDescrizione();
     	} else {
-    		
     		return desc;
-    		
     	}
     }	
 }

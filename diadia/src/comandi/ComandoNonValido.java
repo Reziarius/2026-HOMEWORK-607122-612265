@@ -7,6 +7,7 @@ import Diadia.Partita;
 public class ComandoNonValido implements Comando{
 	
 	private IO io;
+	static final private String nome="nonValido";
 
 	@Override
 	public void esegui(Partita partita) {
@@ -28,5 +29,14 @@ public class ComandoNonValido implements Comando{
 		
 	}
 	
+	public String getNome() {
+		return this.nome;
+	}
+
+	@Override
+	public String getParametro() {
+		// TODO Auto-generated method stub
+		return null;
+	}
 
 }
